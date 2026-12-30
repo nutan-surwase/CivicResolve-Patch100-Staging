@@ -1,6 +1,6 @@
 /* ADDITIVE: AI Agent Desk (new file). Uses its own scope; does not modify app.js behaviour. */
 (function () {
-  const BASE = "https://civicresolve-u7ba.onrender.com/api/agent";
+  const BASE = "https://civicresolve-patch100-staging-api.onrender.com/api/agent";
   const token = () => sessionStorage.getItem("civicresolve_token") || "";
   const q = s => document.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
