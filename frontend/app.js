@@ -186,7 +186,7 @@ document.querySelector("#readPageBtn")?.addEventListener("click",()=>{
 });
 const API = (location.hostname === "localhost" || location.hostname === "127.0.0.1")
   ? "http://127.0.0.1:8000/api"
-  : "https://civicresolve-patch100-staging-api.onrender.com/api";
+  : "https://civicresolve-u7ba.onrender.com/api";
 let grievances = [];
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
