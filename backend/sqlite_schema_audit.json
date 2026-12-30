@@ -1,0 +1,2590 @@
+{
+  "format_version": 1,
+  "source_filename": "grievance.db",
+  "integrity_check": "ok",
+  "table_count": 30,
+  "view_count": 0,
+  "trigger_count": 0,
+  "index_count": 5,
+  "schema_sha256": "9c7a0dee353ca7222e0b5ccd4d2c9d0b466c52e2312de78011d02297e974878b",
+  "tables": [
+    {
+      "name": "agent_meta",
+      "columns": [
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "trace_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "summary",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "sentiment",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "severity",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "affected",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "priority",
+          "declared_type": "REAL",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "priority_reason",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "confidence",
+          "declared_type": "REAL",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "decision",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "policy_rule",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "policy_reason",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "retrieved",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "missing",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "model",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "identity_hiding",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": "0",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "taluka",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "emb",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "emb_mode",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "confirmed_by_citizen",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": "0",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "risk_level",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "risk_reason",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "risk_p",
+          "declared_type": "REAL",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_agent_meta_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "grievance_id"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "051f859b06deb331e2a1d5da3965439df67a2ea490bf1a3bb4d32846e2b1156b"
+    },
+    {
+      "name": "agent_trace",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "trace_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "step",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "kind",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "model",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "started",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "ended",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "input",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "output",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "13c4e4ca51eaaf0ce6934c9a486d657871ec3cfee02f88bb86f7bcc7232b51c2"
+    },
+    {
+      "name": "audit",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "actor",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "model",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "confidence",
+          "declared_type": "REAL",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "timestamp",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "action",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "reasoning",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "a85301f4ba8084cb31754a5196f05679ad9a221bfe92be5107a95105732e9e67"
+    },
+    {
+      "name": "auth_sessions",
+      "columns": [
+        {
+          "name": "token_hash",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "session_json",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "expires_at",
+          "declared_type": "REAL",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "REAL",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "last_seen_at",
+          "declared_type": "REAL",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_auth_sessions_expiry",
+          "unique": false,
+          "origin": "c",
+          "partial": false,
+          "columns": [
+            "expires_at"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_auth_sessions_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "token_hash"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "c423a016ecc2401a60868a58e97603a5e10e670d6cba82706a6ef5efc93aea04"
+    },
+    {
+      "name": "citizen_grievance_links",
+      "columns": [
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "citizen_id",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_citizen_grievance_links_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "grievance_id"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "76c337e5e1896276c609d45174d44daf63328d5f8b2c61b1963e852871f93b26"
+    },
+    {
+      "name": "citizen_notifications",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "citizen_id",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "message",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "is_read",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": "0",
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "5144b4225637a1bf51fee3b4606c5663f2234cd463a9acd223a4fe4e4dc15bb6"
+    },
+    {
+      "name": "citizen_otps",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "email",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "phone",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "otp_hash",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "purpose",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "expires_at",
+          "declared_type": "REAL",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "attempts",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": "0",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "REAL",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "dc9c79ee8f2ae628b29548968bcf4877f3de9b03196710e7333df46117aff658"
+    },
+    {
+      "name": "citizen_pending_registration",
+      "columns": [
+        {
+          "name": "email",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "phone",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 2,
+          "hidden": 0
+        },
+        {
+          "name": "full_name",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_citizen_pending_registration_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "email",
+            "phone"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "15907250f47b2910120ebe8af2b6b498715ed0ffae02012208f1f42dfeeb3310"
+    },
+    {
+      "name": "citizen_status_seen",
+      "columns": [
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "last_status",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "updated_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_citizen_status_seen_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "grievance_id"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "07c3bb6453329da312b35567d5c65c7c24cc6d6418697064a4864e0ecd1e80e1"
+    },
+    {
+      "name": "citizen_users",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "full_name",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "email",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "phone",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "email_verified",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": "1",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "phone_verified",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": "0",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_citizen_users_2",
+          "unique": true,
+          "origin": "u",
+          "partial": false,
+          "columns": [
+            "phone"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_citizen_users_1",
+          "unique": true,
+          "origin": "u",
+          "partial": false,
+          "columns": [
+            "email"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "2b0e463f45ee3656883515b3c6af67c42acb4aa8c8b21e006ea8c61e3aff6609"
+    },
+    {
+      "name": "escalation_recipients",
+      "columns": [
+        {
+          "name": "recipient_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "department_id",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "recipient_name",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "role",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "endpoint_url",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "verification_status",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": "'PENDING'",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "verification_reference",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": "''",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "active",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": "1",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "verified_at",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_escalation_recipient_dept",
+          "unique": false,
+          "origin": "c",
+          "partial": false,
+          "columns": [
+            "department_id",
+            "verification_status",
+            "active"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_escalation_recipients_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "recipient_id"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "be11cdd66385c29e1ccbb37e735f73efec4e0cdc5499491ba6c0c2439f869de5"
+    },
+    {
+      "name": "geocode_cache",
+      "columns": [
+        {
+          "name": "cache_key",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "response_json",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "cached_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_geocode_cache_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "cache_key"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "6e1703df316397fbb3b7e55eda1276dc4c632b3be7e24815612172f0fb2c18f2"
+    },
+    {
+      "name": "grievance_change_log",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "actor",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "change_type",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "old_value",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "new_value",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "e90b1e54a88a7396580d097f533368e539bab23199630e207e6f9e98f3966056"
+    },
+    {
+      "name": "grievance_extra_requests",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "question",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "status",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": "'pending'",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "answer",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": "''",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "token_hash",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "requested_by",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "answered_at",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": "''",
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_extra_request_grievance",
+          "unique": false,
+          "origin": "c",
+          "partial": false,
+          "columns": [
+            "grievance_id",
+            "created_at"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_grievance_extra_requests_2",
+          "unique": true,
+          "origin": "u",
+          "partial": false,
+          "columns": [
+            "token_hash"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_grievance_extra_requests_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "id"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "a3e94764cedc83b110203cbf56d8462b032d634f645481006a05229b9237e9e4"
+    },
+    {
+      "name": "grievance_idempotency",
+      "columns": [
+        {
+          "name": "scope",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "idempotency_key",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 2,
+          "hidden": 0
+        },
+        {
+          "name": "payload_hash",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "response_json",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_grievance_idempotency_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "scope",
+            "idempotency_key"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "e381c3e6f8b9175d40bb257ff41055ca64bdbee51b073b6ce6e3f343b5ab0842"
+    },
+    {
+      "name": "grievances",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "name",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "language",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "category_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "category",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "description",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "location",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "urgency",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "status",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "department",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "sensitive",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "duplicate_group",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "due_at",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "confidence",
+          "declared_type": "REAL",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "resolution",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "disputed",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": "0",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "assigned_to",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "latitude",
+          "declared_type": "REAL",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "longitude",
+          "declared_type": "REAL",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_grievances_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "id"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "2dc4aeac11164d8b64084366e011a455cc4936e95feddee8066fc08fffcf39d0"
+    },
+    {
+      "name": "incident_members",
+      "columns": [
+        {
+          "name": "incident_id",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 2,
+          "hidden": 0
+        },
+        {
+          "name": "linked_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_incident_members_2",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "incident_id",
+            "grievance_id"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_incident_members_1",
+          "unique": true,
+          "origin": "u",
+          "partial": false,
+          "columns": [
+            "grievance_id"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "77a72e7efa700922fbe6f8a5d63656b8ed0b6a2f0442d19069df334a18d99c7a"
+    },
+    {
+      "name": "incidents",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "category_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "department",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "location",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "updated_at",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "member_count",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": "0",
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_incidents_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "id"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "9b32e368a5efe3f4ebc6b1250e666f00f5b39696c97e62ef123a23ed4b775492"
+    },
+    {
+      "name": "managed_officers",
+      "columns": [
+        {
+          "name": "officer_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "department",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "display_name",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "availability",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": "'AVAILABLE'",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "max_open_cases",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": "20",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "is_demo",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": "1",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "verification_status",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": "'DEMO'",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "verification_reference",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": "''",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "updated_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "department_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": "''",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "taluka_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": "''",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "taluka_name",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": "''",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "password_hash",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": "''",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "must_change_password",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": "1",
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_managed_officers_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "officer_id"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "2fb3685b8b2da50d0a18e73a2f7a2372f9f855b69c8cff39fecd942c75d0211f"
+    },
+    {
+      "name": "notification_outbox",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "event_key",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "citizen_id",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "channel",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "recipient",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "recipient_name",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "subject",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "body",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "status",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": "'pending'",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "attempts",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": "0",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "max_attempts",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": "5",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "next_attempt_at",
+          "declared_type": "REAL",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "last_error",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "sent_at",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "lease_until",
+          "declared_type": "REAL",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "lease_token",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_notification_outbox_1",
+          "unique": true,
+          "origin": "u",
+          "partial": false,
+          "columns": [
+            "event_key"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "522c90c87f2359bc98dc2ac23609b99028a4b49364f033b1e7d81820d8e67935"
+    },
+    {
+      "name": "notifications",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "channel",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "message",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "timestamp",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "090dc2ff5932a4be6b7d85df160eeba4f234337cd0736528312fa51ac75c2fb9"
+    },
+    {
+      "name": "officer_notifications",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "event_key",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "officer_id",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "notification_type",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "message",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "is_read",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": "0",
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_officer_notifications",
+          "unique": false,
+          "origin": "c",
+          "partial": false,
+          "columns": [
+            "officer_id",
+            "id"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_officer_notifications_1",
+          "unique": true,
+          "origin": "u",
+          "partial": false,
+          "columns": [
+            "event_key"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "354ae9d56511b7843f2454b3228a362b40dc2eacc49aaa88ea82aa3659cc0610"
+    },
+    {
+      "name": "officer_roster",
+      "columns": [
+        {
+          "name": "officer_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "department_id",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "department_name",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "display_name",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "availability",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": "'AVAILABLE'",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "max_open_cases",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": "20",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "is_demo",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": "1",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "verification_status",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": "'DEMO'",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "verification_reference",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": "''",
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_officer_roster_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "officer_id"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "53482dbe9dd18f82a2a7b5cd879e683e4775e84b7ec7edabfb2b028fba0c1143"
+    },
+    {
+      "name": "rag_vectors",
+      "columns": [
+        {
+          "name": "embedding_mode",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "model_name",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 2,
+          "hidden": 0
+        },
+        {
+          "name": "corpus_hash",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 3,
+          "hidden": 0
+        },
+        {
+          "name": "row_index",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 4,
+          "hidden": 0
+        },
+        {
+          "name": "case_id",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "vector_dim",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "vector_blob",
+          "declared_type": "BLOB",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "updated_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "idx_rag_vectors_corpus",
+          "unique": false,
+          "origin": "c",
+          "partial": false,
+          "columns": [
+            "embedding_mode",
+            "model_name",
+            "corpus_hash",
+            "row_index"
+          ]
+        },
+        {
+          "name": "sqlite_autoindex_rag_vectors_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "embedding_mode",
+            "model_name",
+            "corpus_hash",
+            "row_index"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "4904b4c4818b65438a203a56503fdb71a4183e895fdcdeea1b5aa4f597b9079f"
+    },
+    {
+      "name": "recurrence_alerts",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "category_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "location",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "related_count",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "window_days",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "message",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "timestamp",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_recurrence_alerts_1",
+          "unique": true,
+          "origin": "u",
+          "partial": false,
+          "columns": [
+            "grievance_id",
+            "window_days"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "f74ea0e87c0f0c1bb75c85c900b86614ad999c63f0fc9c42ca2b1f5702d0d315"
+    },
+    {
+      "name": "sla_alerts",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "level",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "message",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "timestamp",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_sla_alerts_1",
+          "unique": true,
+          "origin": "u",
+          "partial": false,
+          "columns": [
+            "grievance_id",
+            "level"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "152e8c1a06236f0b340457c72b77f555a3f6c27f81c2742c873578d403c41bd3"
+    },
+    {
+      "name": "supervisor_pending_registration",
+      "columns": [
+        {
+          "name": "email",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "full_name",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_supervisor_pending_registration_1",
+          "unique": true,
+          "origin": "pk",
+          "partial": false,
+          "columns": [
+            "email"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": false,
+      "ddl_sha256": "112c2476506ea028de8c9063ad2650a03c8a26e0355b1fff7151df2f5e9b4c85"
+    },
+    {
+      "name": "supervisor_users",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "full_name",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "email",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "email_verified",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": "1",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [
+        {
+          "name": "sqlite_autoindex_supervisor_users_1",
+          "unique": true,
+          "origin": "u",
+          "partial": false,
+          "columns": [
+            "email"
+          ]
+        }
+      ],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "abbcfb13363609acc3b17eabcb43dc7daddeb14b5fa1f0138932f5b06724bac1"
+    },
+    {
+      "name": "webhook_log",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "grievance_id",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "event",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "department",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "target",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "channel",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "payload",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "delivery",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "status",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "timestamp",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "response_status",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "71d8f7161a0d2d7897423db20c69e17f3783f33ff73f55e79a01eb12e35d83fa"
+    },
+    {
+      "name": "webhook_outbox",
+      "columns": [
+        {
+          "name": "id",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 1,
+          "hidden": 0
+        },
+        {
+          "name": "webhook_log_id",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "target_url",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "payload",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "status",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": "'pending'",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "attempts",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": "0",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "max_attempts",
+          "declared_type": "INTEGER",
+          "not_null": true,
+          "default_sql": "5",
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "next_attempt_at",
+          "declared_type": "REAL",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "last_error",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "created_at",
+          "declared_type": "TEXT",
+          "not_null": true,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "lease_until",
+          "declared_type": "REAL",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "lease_token",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "response_status",
+          "declared_type": "INTEGER",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        },
+        {
+          "name": "delivered_at",
+          "declared_type": "TEXT",
+          "not_null": false,
+          "default_sql": null,
+          "primary_key_position": 0,
+          "hidden": 0
+        }
+      ],
+      "indexes": [],
+      "foreign_keys": [],
+      "has_autoincrement": true,
+      "ddl_sha256": "b09548777eba2c9774a04c15edcf65c497670ed7b0bdc8611c1363294ea66549"
+    }
+  ],
+  "privacy": "Schema metadata only; no application records or cell values included."
+}
